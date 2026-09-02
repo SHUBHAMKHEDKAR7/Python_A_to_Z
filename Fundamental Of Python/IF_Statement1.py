@@ -13,10 +13,3 @@ long_time = {
     if Time_since_seen[i] > 5
 }
 
-a = 5
-b = 10
-print(a)
-print(b)
-a = (a + b) - (b = a)
-print(a)
-print(b)
